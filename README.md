@@ -1,36 +1,24 @@
-# Technika 2K26 - Official Website
+# Technika 2K26 - Event Information Website
 
 ![Technika Logo](./technika_logo.png)
 
-Welcome to the official repository for **Technika 2K26**, the annual techno-cultural festival of Birla Institute of Technology, Patna. This modern web application serves as the digital gateway to the festival, handling everything from event showcases to user registrations.
+This repository contains the React/Vite website presenting event information for Technika at Birla Institute of Technology, Patna (BIT Patna). The site includes event categories, rules, team information, archives, and public business and policy pages.
 
 ## 🚀 Overview
 
-The Technika 2K26 website is a high-performance, interactive platform built to provide a seamless experience for thousands of participants. It features immersive animations, a robust registration system for various user types (Delegates, Alumni, BIT Students), and real-time status tracking.
+The current routed application is an informational website. It does not contain customer registration, account, checkout, or payment-processing flows. The business name provided for merchant verification is Innovadores; its ownership, authorization, or operating relationship with Technika or BIT Patna has not been established by the project materials.
 
 ## ✨ Key Features
 
 ### 🎭 Event Management
 -   **Categorized Showcases**: Dedicated sections for **Technical**, **Cultural**, **Esports**, **Art & Craft**, and **Frame & Focus** events.
--   **Detailed Event Pages**: Each event (e.g., *Hackathon*, *Robo War*, *Solo Saga*) has its own space with rules, problem statements, and registration links.
--   **Dynamic Rulebooks**: Integrated PDF viewers for event rulebooks.
+-   **Event Details**: Event category pages show descriptions, available rules, and entry-fee listings.
+-   **Archives**: A gallery of previous Technika event images.
 
-### 🔐 User Roles & Registration
--   **Delegates**: 
-    -   **Solo Registration**: Individual pass generation.
-    -   **Group Registration**: Team creation and management flow.
--   **Alumni Portal**: Verification and registration for college alumni.
--   **BIT Students**: Seamless internal registration flow.
--   **Profile Dashboard**: A central hub for users to view:
-    -   Technika ID (T-ID) and QR Code.
-    -   Registered Events status.
-    -   Payment status verification.
-
-### 🏠 Logistics
--   **Accommodation System**: Integrated form and status tracking for out-of-station participants requesting stay.
-    -   **Eligibility**: Available for Alumni and non-BIT student Delegates.
-    -   **Pricing**: INR 1,499 (includes 3 nights stay + meals).
-    -   **Coverage**: Breakfast, Lunch, Snacks, Dinner, and basic amenities.
+### 📄 Business and policies
+-   Public About Us, Contact Us, Privacy Policy, Terms & Conditions, and Refund & Cancellation Policy pages.
+-   Business email and registered address remain marked for confirmation; refund and merchant-authorization decisions require approval.
+-   No shipping page is provided because the current site does not present physical goods for delivery.
 
 ### 🎨 UI/UX Excellence
 -   **Immersive Animations**: Powered by **GSAP** and **Framer Motion** for a premium feel.
@@ -47,7 +35,6 @@ This project harnesses the latest web technologies for speed and scalability:
 | **Build Tool** | **Vite** | v7 | Lightning-fast development and building. |
 | **Styling** | **Tailwind CSS** | v4 | Utility-first CSS for rapid design. |
 | **Language** | **JavaScript** | ESModules | Core logic implementation. |
-| **Backend / BaaS** | **Firebase** | v12 | Authentication, Firestore Database. |
 | **Animations** | **GSAP** | v3 | Complex, high-performance animations. |
 | **Micro-interactions** | **Framer Motion** | v12 | React-native feeling gestures and layout transitions. |
 | **Scrolling** | **Lenis** | v1 | Smooth scrolling normalization. |
@@ -58,12 +45,12 @@ This project harnesses the latest web technologies for speed and scalability:
 ```bash
 src/
 ├── components/       # Reusable UI components (Nav, Footer, ChromaGrid, etc.)
-├── context/          # Global state (Auth, Popup, Entitlements, Transition)
+├── context/          # Popup and page-transition state
 ├── events/           # Specific event landing pages (Technical.jsx, Cultural.jsx...)
 ├── fonts/            # Custom typefaces
 ├── hooks/            # Custom React hooks
-├── lib/              # Utilities, API helpers, and Constants (eventIds.js)
-├── pages/            # Main route pages (Home, Profile, Login, Core, etc.)
+├── lib/              # Shared utilities and business information
+├── pages/            # Home, event, team, archive, and business-policy pages
 ├── App.jsx           # Main Application Routing
 ├── firebase.js       # Firebase initialization and config
 ├── index.css         # Global styles and Tailwind directives
@@ -80,8 +67,8 @@ src/
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/AayushArya28/technikna_2K25.git
-    cd technikna_2K25
+    git clone https://github.com/Ashutosh9470/technika_archive.git
+    cd technika_archive
     ```
 
 2.  **Install dependencies:**
@@ -89,20 +76,7 @@ src/
     npm install
     ```
 
-3.  **Environment Configuration:**
-    Create a `.env.local` file in the root directory and add your Firebase credentials:
-    ```env
-    VITE_FIREBASE_API_KEY=your_api_key
-    VITE_FIREBASE_AUTH_DOMAIN=your_project_id.firebaseapp.com
-    VITE_FIREBASE_PROJECT_ID=your_project_id
-    VITE_FIREBASE_STORAGE_BUCKET=your_project_id.appspot.com
-    VITE_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-    VITE_FIREBASE_APP_ID=your_app_id
-    VITE_FIREBASE_MEASUREMENT_ID=your_measurement_id
-    ```
-    > **Note:** Without these keys, Authentication and Database features will not work.
-
-4.  **Start Development Server:**
+3.  **Start Development Server:**
     ```bash
     npm run dev
     ```
@@ -128,13 +102,17 @@ npm run preview
 | `/technical` | Technical Events List |
 | `/cultural` | Cultural Events List |
 | `/esports` | Gaming & Esports Tournaments |
-| `/login` | User Authentication |
-| `/profile` | User Dashboard (Status, QR, Events) |
-| `/delegate-registration` | Solo Delegate Registration |
-| `/delegate-group-registration`| Group Delegate Registration |
-| `/alumni` | Alumni Registration & Status |
+| `/art-craft` | Art & Craft Events |
+| `/frame-focus` | Frame & Focus Events |
+| `/timeline` | Event timeline |
+| `/archives` | Previous event gallery |
 | `/core` | Core Team Members |
 | `/devs` | Developer Credits |
+| `/about-us` | Business and website information |
+| `/contact-us` | Business contact information |
+| `/privacy-policy` | Privacy practices and pending confirmations |
+| `/terms-and-conditions` | Website terms and pending confirmations |
+| `/refund-policy` | Refund and cancellation decisions awaiting approval |
 
 ---
 

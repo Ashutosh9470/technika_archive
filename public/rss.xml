@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>Technika Official Updates</title>
+    <title>Technika Event Information</title>
     <link>https://www.technika.co</link>
-    <description>Official updates and events from Technika</description>
+    <description>Event information for Technika at BIT Patna</description>
 
     <item>
-      <title>Technika 2K25 Announced</title>
+      <title>Technika 2K26 Event Information</title>
       <link>https://www.technika.co/events</link>
-      <description>Technika 2K25 events are now live.</description>
+      <description>Event categories, rules, and entry-fee listings are available on the Events page.</description>
     </item>
   </channel>
 </rss>

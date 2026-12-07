@@ -9,6 +9,13 @@ import ArtCraft from "./events/ArtCraft.jsx";
 import FrameFocus from "./events/FrameFocus.jsx";
 import { Core } from "./pages/Core.jsx";
 import { Footer } from "./components/Footer.jsx";
+import {
+  AboutUs,
+  ContactUs,
+  PrivacyPolicy,
+  RefundPolicy,
+  TermsAndConditions,
+} from "./pages/BusinessPages.jsx";
 import Devs from "./pages/Devs";
 import Timeline from "./pages/Timeline";
 import Archives from "./pages/Archives";
@@ -33,6 +40,11 @@ function App() {
     { path: "/timeline", Component: Timeline },
     { path: "/archives", Component: Archives },
     { path: "/devs", Component: Devs },
+    { path: "/about-us", Component: AboutUs },
+    { path: "/contact-us", Component: ContactUs },
+    { path: "/privacy-policy", Component: PrivacyPolicy },
+    { path: "/terms-and-conditions", Component: TermsAndConditions },
+    { path: "/refund-policy", Component: RefundPolicy },
   ];
 
   useEffect(() => {

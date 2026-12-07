@@ -470,7 +470,7 @@ export default function CircularGallery({
     };
   }, [items, bend, textColor, borderRadius, font, scrollSpeed, scrollEase]);
   return (
-        <div className="bg-[url('/images/event-bg.jpg')] w-full h-full overflow-hidden mt-10">
+        <div className="bg-[url('/images/mainbg.png')] w-full h-full overflow-hidden mt-10">
             <h1 className="text-center text-4xl font-bold pb-3 text-black">
                 Events
             </h1>

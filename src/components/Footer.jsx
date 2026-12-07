@@ -11,6 +11,12 @@ import {
   Phone,
   MapPin,
 } from "lucide-react";
+import {
+  BUSINESS_EMAIL_PLACEHOLDER,
+  BUSINESS_NAME,
+  BUSINESS_PHONE,
+  BUSINESS_PHONE_LINK,
+} from "../lib/businessInfo";
 
 // Parallax star configuration (position + depth)
 const STAR_CONFIGS = [
@@ -126,6 +132,11 @@ export function Footer() {
     { text: "Events", to: "/events" },
     { text: "Core Team", to: "/core" },
     { text: "Devs", to: "/devs" },
+    { text: "About Us", to: "/about-us" },
+    { text: "Contact Us", to: "/contact-us" },
+    { text: "Privacy Policy", to: "/privacy-policy" },
+    { text: "Terms & Conditions", to: "/terms-and-conditions" },
+    { text: "Refund & Cancellation Policy", to: "/refund-policy" },
   ];
 
   return (
@@ -211,6 +222,32 @@ export function Footer() {
             style={{ transform: "translateY(30px)" }}
           >
             <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-semibold text-white">
+                  {BUSINESS_NAME}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-400">
+                  This website presents event information for Technika at BIT
+                  Patna. Innovadores&apos; operating and authorization
+                  relationship to the event or institution has not been
+                  confirmed.
+                </p>
+                <div className="mt-4 space-y-2 text-sm text-gray-400">
+                  <a
+                    href={BUSINESS_PHONE_LINK}
+                    className="flex items-center gap-2 hover:text-red-400"
+                  >
+                    <Phone size={16} /> <span>{BUSINESS_PHONE}</span>
+                  </a>
+                  <p className="flex items-start gap-2">
+                    <Mail size={16} className="mt-0.5 shrink-0" />
+                    <span>
+                      Official business email: {BUSINESS_EMAIL_PLACEHOLDER}
+                    </span>
+                  </p>
+                </div>
+              </div>
+
               {/* BIT */}
               <div className="flex items-center space-x-4">
                 <div className="w-16 h-16 bg-slate-900 border border-slate-700 rounded-lg p-2 overflow-hidden">
@@ -250,21 +287,27 @@ export function Footer() {
             className="opacity-0 transition-all duration-700 ease-out delay-200"
             style={{ transform: "translateY(30px)" }}
           >
-            <h3 className="text-lg font-semibold mb-4 text-white">Important Links</h3>
-            <ul className="space-y-2 text-sm mb-8">
-              {INTERNAL_LINKS.map(({ text, to }) => (
-                <li key={text}>
-                  <Link
-                    to={to}
-                    className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover:translate-x-1 inline-block"
-                  >
-                    {text}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+            <nav aria-label="Business and policy links">
+              <h3 className="text-lg font-semibold mb-4 text-white">
+                Important Links
+              </h3>
+              <ul className="space-y-2 text-sm mb-8">
+                {INTERNAL_LINKS.map(({ text, to }) => (
+                  <li key={text}>
+                    <Link
+                      to={to}
+                      className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover:translate-x-1 inline-block"
+                    >
+                      {text}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
 
-            <h3 className="text-lg font-semibold mb-4 text-white">Follow Us</h3>
+            <h3 className="text-lg font-semibold mb-4 text-white">
+              Technika social links (not confirmed as Innovadores accounts)
+            </h3>
             <div className="flex space-x-4">
               {ICON_COMPONENTS.map((Icon, i) => {
                 // Facebook button intentionally commented out (index 0)
@@ -297,8 +340,12 @@ export function Footer() {
             style={{ transform: "translateY(30px)" }}
           >
             <h3 className="text-lg font-semibold mb-4 text-white">
-              BIT Patna Location
+              Technika Event Location
             </h3>
+            <p className="mb-3 text-xs leading-relaxed text-gray-400">
+              BIT Patna is shown as an event location in project materials. It
+              is not Innovadores&apos; confirmed registered business address.
+            </p>
 
             <div className="bg-slate-900 rounded-lg overflow-hidden h-48 mb-4 border border-slate-700">
               <iframe
@@ -323,10 +370,10 @@ export function Footer() {
               </a>
          
               <a
-                href="mailto:technika@bitmesra.ac.in"
+                href="/contact-us"
                 className="flex items-center space-x-2 hover:text-red-400 transition-colors duration-300"
               >
-                <Mail size={16} /> <span>technika@bitmesra.ac.in</span>
+                <Mail size={16} /> <span>Business contact information</span>
               </a>
             </div>
           </div>
@@ -334,7 +381,9 @@ export function Footer() {
 
         {/* Bottom */}
         <div className="border-t border-slate-800 pt-8 text-sm">
-          <p className="text-gray-500">© 2026 BIT Mesra - Technika</p>
+          <p className="text-gray-500">
+            © {new Date().getFullYear()} {BUSINESS_NAME}. All rights reserved.
+          </p>
         </div>
       </div>
 

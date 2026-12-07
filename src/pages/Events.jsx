@@ -62,43 +62,10 @@ export function Events() {
           </div>
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
-          <a
-            href="/rulebooks/technika-event-brochure.pdf"
-            download
-            className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white hover:bg-white/20 transition text-sm"
-          >
-            Download Event Brochure
-          </a>
-          <a
-            href="/rulebooks/technical-rulebook.pdf"
-            download
-            className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white hover:bg-white/20 transition text-sm"
-          >
-            Download Technical Rulebook PDF
-          </a>
-          <a
-            href="/rulebooks/art-and-craft-rulebook.pdf"
-            download
-            className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white hover:bg-white/20 transition text-sm"
-          >
-            Download Art & Craft Rulebook PDF
-          </a>
-          <a
-            href="/rulebooks/cultural-rulebook.pdf"
-            download
-            className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white hover:bg-white/20 transition text-sm"
-          >
-            Download Cultural Rulebook PDF
-          </a>
-          <a
-            href="/rulebooks/frame-and-focus-rulebook.pdf"
-            download
-            className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-white hover:bg-white/20 transition text-sm"
-          >
-            Download Frame & Focus Rulebook PDF
-          </a>
-        </div>
+        <p className="mt-4 text-center text-sm text-white/55">
+          Select an event to view its details and available rules. Separate
+          downloadable rulebook files are not available on this website.
+        </p>
 
         <div className="flex items-center justify-center">
           <div className="max-w-6xl w-full mt-12">
